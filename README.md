@@ -3,7 +3,7 @@
 Permainan mini HTML5 satu fail (`index.html`) bertema tradisi Malaysia untuk telefon dan PC, lengkap dengan bunyi retro Web Audio API serta simpanan skor dan koleksi dalam `localStorage`.
 
 ## Main Live
-https://shahrolridzal.github.io/sukaneka-kampong/
+https://shahrolridzal.github.io/Sukaneka-Kampong/
 
 ## Mini-Game
 - **Pangkah Gasing**: Pertarungan arena gaya Beyblade dengan kawalan arah dan *dash* pangkah.
